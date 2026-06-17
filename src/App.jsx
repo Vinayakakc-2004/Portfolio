@@ -17,7 +17,8 @@ import {
 const skills = {
   "Programming Languages": [  "Python" ],
   "Web Technologies": ["HTML", "CSS", "JavaScript"],
-  "Tools": [ "Git", "GitHub" ,"Postman"],
+  "FrameWorks":["Django"],
+  "Tools": [ "Git", "GitHub" ,"Postman" , "Vs Code"],
   "Data Base": ["MySQL"],
   
 };
